@@ -3,11 +3,11 @@
   "version": "1.0.0",
   "description": "Sample testcase for running ci/cd pipleine with Typescript",
   "main": "index.js",
-"scripts": {
-  "test": "playwright test",
-  "test:headed": "playwright test --headed",
-  "test:debug": "playwright test --debug"
-},
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/surajjibhakate1234-dot/playwright_typescript_ai_powered_ci_cd.git"
@@ -22,6 +22,12 @@
   "homepage": "https://github.com/surajjibhakate1234-dot/playwright_typescript_ai_powered_ci_cd#readme",
   "devDependencies": {
     "@playwright/test": "^1.65.0",
-    "@types/node": "^26.6.6"
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.4.0",
+    "openai": "^7.57.0"
   }
 }
